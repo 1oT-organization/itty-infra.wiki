@@ -2,18 +2,18 @@ Welcome to the be04-4th-1oT-ITTY wiki!
 
 
 
-[00. Docker, Kubernetes 개념 정리](https://github.com/beyond-sw-camp/be04-4th-1oT-ITTY/wiki/00.-Docker,-Kubernetes-%EA%B0%9C%EB%85%90-%EC%A0%95%EB%A6%AC)
+[00. Docker, Kubernetes 개념 정리](https://github.com/1oT-Itty/itty-infra/wiki/00.-Docker,-Kubernetes-%EA%B0%9C%EB%85%90-%EC%A0%95%EB%A6%AC)
 
-[01. Java Convention](https://github.com/beyond-sw-camp/be04-4th-1oT-ITTY/wiki/01.-Java-Convention)
+[01. Java Convention](https://github.com/1oT-Itty/itty-infra/wiki/01.-Java-Convention)
 
-[02. Build Sequence](https://github.com/beyond-sw-camp/be04-4th-1oT-ITTY/wiki/01.-Java-Convention)
+[02. Build Sequence](https://github.com/1oT-Itty/itty-infra/wiki/02.-Build-Sequence)
 
-[03. Redis Settings](https://github.com/beyond-sw-camp/be04-4th-1oT-ITTY/wiki/03.-Redis-settings)
+[03. Redis Settings](https://github.com/1oT-Itty/itty-infra/wiki/03.-Redis-settings)
 
-[04. Database Settings](https://github.com/beyond-sw-camp/be04-4th-1oT-ITTY/wiki/04.-Database-Settings)
+[04. Database Settings](https://github.com/1oT-Itty/itty-infra/wiki/04.-Database-Settings)
 
-[05. Monitoring System ‐ Prometheus, Grafana](https://github.com/beyond-sw-camp/be04-4th-1oT-ITTY/wiki/05.-Monitoring-System-%E2%80%90-Prometheus,-Grafana)
+[05. Monitoring System ‐ Prometheus, Grafana](https://github.com/1oT-Itty/itty-infra/wiki/05.-Monitoring-System-%E2%80%90-Prometheus,-Grafana)
 
-[06. Jenkins를 통한 CI‐CD](https://github.com/beyond-sw-camp/be04-4th-1oT-ITTY/wiki/06.-Jenkins%EB%A5%BC-%ED%86%B5%ED%95%9C-CI%E2%80%90CD)
+[06. Jenkins를 통한 CI‐CD](https://github.com/1oT-Itty/itty-infra/wiki/06.-Jenkins%EB%A5%BC-%ED%86%B5%ED%95%9C-CI%E2%80%90CD)
 
-[07. 빌드가 제대로 되지 않았을 때](https://github.com/beyond-sw-camp/be04-4th-1oT-ITTY/wiki/07.-%EB%B9%8C%EB%93%9C%EA%B0%80-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EB%90%98%EC%A7%80-%EC%95%8A%EC%95%98%EC%9D%84-%EB%95%8C)
+[07. 빌드가 제대로 되지 않았을 때](https://github.com/1oT-Itty/itty-infra/wiki/07.-%EB%B9%8C%EB%93%9C%EA%B0%80-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EB%90%98%EC%A7%80-%EC%95%8A%EC%95%98%EC%9D%84-%EB%95%8C)
